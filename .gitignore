@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Application Specific
+notas/
+*.pdf
+*.xml
+debug_standard.xml
+NFe_*.pdf
